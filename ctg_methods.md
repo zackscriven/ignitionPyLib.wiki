@@ -1,0 +1,1 @@
+This is to document all ctg methods.  Ctg or "click to graph" is a custom built code that allows trending of any point that displays on a scada screen.  This code builds the necessary pen data set by querying a standard tag database with necessary columns, or by creating a default pen if no database is specified, or the connection is not available.
