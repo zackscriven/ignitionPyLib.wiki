@@ -1,0 +1,2 @@
+This page documents all configuration and dependencies needed for our standard tag data table.  This includes what custom properties are needed on the table, and what code is needed under each table extension function to import functions from this library.  This library mostly contains the refresh function which takes 2 dataset properties on the table itself: sites and tags , and combines them into a table with tags representing values in each column and sites representing each row in the table data.
+
